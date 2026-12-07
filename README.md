@@ -62,7 +62,7 @@ On a single server WordPress talks to MySQL on the same machine. With two server
 | MySQL user is `wordpress@localhost` | MySQL user is `wordpress@<web-ip>` | `roles/mysql/tasks/database.yaml` |
 | `DB_HOST` is `localhost` | `DB_HOST` is the db server's IP | `roles/wordpress/templates/wp-config.php.j2` |
 
-Before writing `wp-config.php`, the `wordpress` role checks from the web server that port 3306 on the db server is reachable. At the end of `site.yaml` a request to the site proves the full chain works: WordPress answers HTTP 500 when it cannot reach its database, so HTTP 200 means the connection is good.
+Before writing `wp-config.php`, the `wordpress` role checks from the web server that port 3306 on the db server is reachable. 
 
 ## Running it again
 
